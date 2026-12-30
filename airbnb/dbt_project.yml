@@ -38,3 +38,7 @@ models:
       +materialized: table
     src:
       +materialized: ephemeral
+
+data_tests:
+  +store_failures: true  # By default will store in <target_schema>_dbt_test__audit schema
+  +schema: _test_failures   # Overrides default schema for test storage with <target_schema>_<+schema>
